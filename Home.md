@@ -7,3 +7,8 @@ Platibus is a decentralized asynchronous messaging framework designed to be plat
  - [Hosting](3.-Hosting)
  - [Sending Messages](4.-Sending-Messages)
  - [Handling Messages](5.-Handling-Messages)
+
+## Release Notes
+
+ - [2.0](2.0-Release-Notes)
+ - [1.0](1.0-Release-Notes)
