@@ -1,5 +1,3 @@
-# 2.0 Release Notes
-
 The forthcoming 2.0 release features a slight refactor to enable support for RabbitMQ-based message transport.
 
  - Hosting and Transport
