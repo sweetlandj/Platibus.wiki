@@ -1,5 +1,3 @@
-# 1.0 Release Notes
-
 This is the initial release of Platibus.
 
 ## Change Log
