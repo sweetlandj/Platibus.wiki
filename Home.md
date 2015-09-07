@@ -1,10 +1,10 @@
 Platibus is a decentralized asynchronous messaging framework designed to be platform and language agnostic. The goal of this project is to make durable asynchronous transmission and processing of messages as simple as possible.
 
- - [Installation](1.-Installation)
- - [Configuration](2.-Configuration)
- - [Hosting](3.-Hosting)
- - [Sending Messages](4.-Sending-Messages)
- - [Handling Messages](5.-Handling-Messages)
+ 1. [Installation](1.-Installation)
+ 2. [Hosting](2.-Hosting)
+ 3. [Configuration](3.-Configuration)
+ 4. [Sending Messages](4.-Sending-Messages)
+ 5. [Handling Messages](5.-Handling-Messages)
 
 ## Release Notes
 
